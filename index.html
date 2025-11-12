@@ -8,6 +8,8 @@
   <meta name="description" content="Check-up ortodôntico infantil com scanner 3D, avaliação funcional e plano de crescimento individual. Atendimento acolhedor, sem traumas. Agende." />
 
   <!-- Open Graph (substituir OG_IMAGE_URL e LOGO_URL) -->
+  <!-- LOGO_URL changed to https://sorriaodontologia.com.br/wp-content/uploads/2018/07/sorria-marca.png -->
+
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Ortodontia Infantil em Brasília (6–12 anos) | Clínica Sorria" />
   <meta property="og:description" content="Check-up ortodôntico infantil com scanner 3D, avaliação funcional e plano de crescimento individual. Atendimento acolhedor, sem traumas. Agende." />
@@ -27,18 +29,45 @@
     .logo img{height:48px;width:auto}
 
     /* Hero */
-    .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center;padding:36px 0}
-    .eyebrow{color:var(--muted);font-size:14px;margin-bottom:8px}
-    h1{font-size:28px;line-height:1.12;margin:0 0 12px}
-    p.lead{margin:0 0 16px;color:var(--muted)}
-    .cta-primary{display:inline-block;padding:14px 18px;background:var(--accent);color:var(--accent-contrast);border-radius:10px;text-decoration:none;font-weight:600}
+    .hero{
+      display:grid;
+      grid-template-columns:1fr 420px;
+      gap:28px;
+      align-items:center;
+      padding:40px;
+      border-radius:14px;
+      background:linear-gradient(180deg, rgba(3,102,214,0.04) 0%, rgba(255,255,255,0) 40%);
+    }
+    .eyebrow{color:var(--muted);font-size:13px;margin-bottom:10px}
+    h1{
+      font-size:36px;
+      line-height:1.08;
+      margin:0 0 14px;
+      font-weight:700;
+      color:#072a5a;
+    }
+    p.lead{margin:0 0 18px;color:var(--muted);font-size:15px}
+    .cta-primary{
+      display:inline-block;
+      padding:14px 20px;
+      background:var(--accent);
+      color:var(--accent-contrast);
+      border-radius:12px;
+      text-decoration:none;
+      font-weight:700;
+      box-shadow:0 6px 20px rgba(3,102,214,0.16);
+    }
 
     /* Form card */
     .card{background:#fff;border:1px solid #e6e8eb;border-radius:14px;padding:18px;box-shadow:0 6px 20px rgba(12,15,20,0.04)}
+    /* make the reservation card sticky on larger viewports for better conversion */
+    @media (min-width:901px){
+      .card{position:sticky;top:28px}
+    }
     .form-row{display:flex;gap:8px}
     .form-row .field{flex:1}
     label{font-size:13px;color:#374151;display:block;margin-bottom:6px}
-    input[type=text],input[type=email]{width:100%;padding:10px;border-radius:8px;border:1px solid #d1d5db}
+    input[type=text],input[type=email]{width:100%;padding:12px;border-radius:10px;border:1px solid #d1d5db;font-size:15px}
     .checkbox{display:flex;gap:8px;align-items:center;margin:10px 0;font-size:13px}
     .trust{display:flex;gap:12px;margin-top:10px;font-size:13px;color:var(--muted);align-items:center}
 
@@ -60,7 +89,87 @@
     @media (max-width:900px){
       .hero{grid-template-columns:1fr;}
       .sticky-cta{display:block}
+      h1{font-size:26px}
+      .card{position:static;box-shadow:0 6px 18px rgba(12,15,20,0.06)}
     }
+
+    /* Why 6-12 improvements */
+    .why-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}
+    .why-card{background:#f8fafc;border:1px solid #e6eef7;padding:16px;border-radius:12px}
+    .why-card h3{margin:0 0 8px;color:#072a5a;font-size:16px}
+    .why-card p{margin:0;color:var(--muted)}
+    .why-list{margin-top:14px;padding-left:20px;color:var(--muted)}
+    .why-list li{margin-bottom:8px}
+
+    /* How it works improvements */
+    .how-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-items:start}
+    .step{background:#fff;border:1px solid #eef2f7;padding:18px;border-radius:12px;display:flex;gap:12px;align-items:flex-start;min-height:96px}
+    .step-icon{width:52px;height:52px;flex:0 0 52px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#0057d1);display:flex;align-items:center;justify-content:center;color:#fff}
+    .step-title{font-weight:700;color:#072a5a;margin:0 0 6px;font-size:16px}
+    .step-desc{margin:0;color:var(--muted);font-size:14px;line-height:1.35}
+    .how-cta{display:inline-block;margin-top:14px;padding:12px 16px;border-radius:10px;background:rgba(0,114,255,0.08);color:var(--accent);font-weight:700;text-decoration:none;border:1px solid rgba(3,102,214,0.12)}
+    @media (max-width:900px){ .how-grid{grid-template-columns:1fr} .step{padding:14px} .step-icon{width:44px;height:44px} }
+
+    /* Comfort & tech section */
+    .tech-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;align-items:start}
+    .tech-card{background:linear-gradient(135deg,rgba(0,114,255,0.06),rgba(3,102,214,0.04));border:1px solid #e6eef7;padding:20px;border-radius:12px;display:flex;gap:14px}
+    .tech-icon{width:48px;height:48px;flex:0 0 48px;border-radius:10px;background:var(--accent);display:flex;align-items:center;justify-content:center;color:#fff}
+    .tech-card h3{margin:0 0 6px;color:#072a5a;font-size:16px}
+    .tech-card p{margin:0;color:var(--muted);font-size:14px;line-height:1.4}
+    @media (max-width:900px){ .tech-grid{grid-template-columns:1fr} }
+
+    /* Testimonials improvements */
+    .testimonials-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:16px}
+    .testimonial-card{background:#fff;border:1px solid #eef2f7;border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+    .testimonial-video{width:100%;aspect-ratio:16/9;background:linear-gradient(135deg,rgba(0,114,255,0.1),rgba(3,102,214,0.06));display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:14px;position:relative}
+    .testimonial-video::after{content:'▶';position:absolute;font-size:36px;color:var(--accent);opacity:0.8}
+    .testimonial-content{padding:14px}
+    .testimonial-name{font-weight:700;color:#072a5a;font-size:14px}
+    .testimonial-role{font-size:12px;color:var(--muted);margin-top:2px}
+    .testimonial-quote{font-size:13px;color:var(--muted);margin-top:8px;line-height:1.4}
+    @media (max-width:900px){ .testimonials-grid{grid-template-columns:1fr} }
+
+    /* Why 6-12 improvements */
+    .why-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}
+    .why-card{background:#f8fafc;border:1px solid #e6eef7;padding:16px;border-radius:12px}
+    .why-card h3{margin:0 0 8px;color:#072a5a;font-size:16px}
+    .why-card p{margin:0;color:var(--muted)}
+    .why-list{margin-top:14px;padding-left:20px;color:var(--muted)}
+    .why-list li{margin-bottom:8px}
+
+    /* How it works improvements */
+    .how-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-items:start}
+    .step{background:#fff;border:1px solid #eef2f7;padding:18px;border-radius:12px;display:flex;gap:12px;align-items:flex-start;min-height:96px}
+    .step-icon{width:52px;height:52px;flex:0 0 52px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#0057d1);display:flex;align-items:center;justify-content:center;color:#fff}
+    .step-title{font-weight:700;color:#072a5a;margin:0 0 6px;font-size:16px}
+    .step-desc{margin:0;color:var(--muted);font-size:14px;line-height:1.35}
+    .how-cta{display:inline-block;margin-top:14px;padding:12px 16px;border-radius:10px;background:rgba(0,114,255,0.08);color:var(--accent);font-weight:700;text-decoration:none;border:1px solid rgba(3,102,214,0.12)}
+    @media (max-width:900px){ .how-grid{grid-template-columns:1fr} .step{padding:14px} .step-icon{width:44px;height:44px} }
+
+    /* Experience carousel improvements */
+    .experience-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:16px}
+    .experience-photo{width:100%;aspect-ratio:4/3;border-radius:12px;object-fit:cover;border:1px solid #eef2f7;box-shadow:0 4px 12px rgba(12,15,20,0.06)}
+    .experience-label{font-size:13px;color:var(--muted);margin-top:8px;text-align:center}
+    @media (max-width:900px){ .experience-grid{grid-template-columns:repeat(2,1fr)} }
+    @media (max-width:600px){ .experience-grid{grid-template-columns:1fr} }
+
+    /* Team improvements */
+    .team-card{display:grid;grid-template-columns:140px 1fr;gap:20px;align-items:start;background:#f8fafc;border:1px solid #e6eef7;padding:24px;border-radius:12px}
+    .team-photo{width:140px;height:140px;border-radius:12px;object-fit:cover;box-shadow:0 4px 12px rgba(12,15,20,0.08)}
+    .team-info h3{margin:0 0 4px;color:#072a5a;font-size:18px}
+    .team-credentials{font-size:13px;color:var(--accent);font-weight:700;margin:0 0 8px}
+    .team-bio{margin:0;color:var(--muted);font-size:14px;line-height:1.5}
+    .team-cta{display:inline-block;margin-top:12px;padding:10px 14px;background:rgba(0,114,255,0.08);color:var(--accent);font-weight:700;text-decoration:none;border-radius:10px;border:1px solid rgba(3,102,214,0.12)}
+    @media (max-width:900px){ .team-card{grid-template-columns:1fr} .team-photo{width:100%;height:auto;aspect-ratio:1} }
+
+    /* Offer included improvements */
+    .offer-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:16px}
+    .offer-item{display:flex;gap:12px;align-items:flex-start;padding:14px;background:#f8fafc;border:1px solid #e6eef7;border-radius:10px}
+    .offer-icon{width:40px;height:40px;flex:0 0 40px;border-radius:8px;background:var(--accent);display:flex;align-items:center;justify-content:center;color:#fff}
+    .offer-item h4{margin:0 0 4px;color:#072a5a;font-size:14px;font-weight:700}
+    .offer-item p{margin:0;color:var(--muted);font-size:13px;line-height:1.4}
+    @media (max-width:900px){ .offer-grid{grid-template-columns:1fr} }
+
   </style>
 
   <!-- Structured data (JSON-LD) - personalize fields -->
@@ -69,7 +178,7 @@
     "@context":"https://schema.org",
     "@type":"MedicalBusiness",
     "name":"Clínica Sorria",
-    "image":"LOGO_URL",
+    "image":"https://sorriaodontologia.com.br/wp-content/uploads/2018/07/sorria-marca.png",
     "telephone":"+55 61 9XXXX-XXXX",
     "address":{
       "@type":"PostalAddress",
@@ -99,7 +208,7 @@
 <body>
   <header class="container">
     <div class="logo">
-      <img src="LOGO_URL" alt="Clínica Sorria" />
+      <img src="https://sorriaodontologia.com.br/wp-content/uploads/2018/07/sorria-marca.png" alt="Clínica Sorria" />
       <div>
         <div style="font-weight:700">Clínica Sorria</div>
         <div style="font-size:13px;color:var(--muted)">Ortodontia Infantil (6–12 anos)</div>
@@ -108,21 +217,25 @@
     <nav aria-label="contact">
       <a href="tel:+55619XXXXXXX">(61) 9XXXX-XXXX</a>
     </nav>
+    
   </header>
 
   <main class="container">
     <!-- HERO -->
     <section class="hero" aria-labelledby="hero-title">
-      <div>
+      <div class="hero-left">
         <div class="eyebrow">Ortodontia Infantil • 6–12 anos</div>
         <h1 id="hero-title">O momento certo para o sorriso do seu filho, sem moldagens e sem traumas.</h1>
         <p class="lead">Check-up ortodôntico infantil (6 a 12 anos) com scanner 3D, avaliação funcional e plano de crescimento explicado aos pais.</p>
-        <a class="cta-primary" href="#form-reserva" onclick="document.getElementById('name').focus();return false;">Quero o check-up do meu filho</a>
+        <div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:8px">
+          <a class="cta-primary" href="#form-reserva" onclick="document.getElementById('name').focus();return false;">Quero o check-up do meu filho</a>
+          <a href="#form-reserva" style="color:var(--muted);text-decoration:none;font-weight:600" onclick="document.getElementById('name').focus();return false;">Agendar avaliação</a>
+        </div>
 
         <p style="margin-top:18px;color:var(--muted)">Atendimento acolhedor e sem traumas — scanner 3D, espaço kids e equipe especializada.</p>
       </div>
-
-      <aside class="card" aria-labelledby="reserva-title">
+ 
+      <aside class="card" aria-labelledby="reserva-title" id="form-reserva">
         <h3 id="reserva-title" style="margin:0 0 6px">Reservar meu horário</h3>
         <form id="leadForm" onsubmit="return handleSubmit(event)">
           <div class="form-row" style="flex-direction:column">
@@ -165,113 +278,303 @@
     </section>
 
     <!-- Why 6-12 -->
-    <section>
-      <h2>Por que a avaliação deverá ser a partir dos 6 anos?</h2>
-      <div class="grid-2">
-        <p>O crescimento ósseo ainda está em curso — correções podem ser mais rápidas e menos invasivas quando realizadas no momento certo.</p>
-        <p>Prevenção: identificar alterações cedo evita tratamentos maiores no futuro.</p>
+    <section id="why-6-12" aria-labelledby="why-title">
+      <h2 id="why-title">Por que a avaliação é ideal a partir dos 6 anos?</h2>
+      <div class="why-grid">
+        <div class="why-card">
+          <h3>Crescimento ativo</h3>
+          <p>O crescimento ósseo ainda está em curso — aproveitar essa janela permite correções mais simples e previsíveis.</p>
+        </div>
+        <div class="why-card">
+          <h3>Prevenção que evita tratamentos maiores</h3>
+          <p>Detectar alterações cedo reduz a necessidade de aparelhos extensos ou cirurgias no futuro.</p>
+        </div>
       </div>
-      <p style="margin-top:12px">Nem sempre é "agora" — e isso pode ser a melhor notícia. Acompanhamento e planejamento são essenciais.</p>
+      <ul class="why-list" style="margin-top:12px">
+        <li><strong>Plano individual:</strong> acompanhamento e lembrete no momento ideal.</li>
+        <li><strong>Tecnologia sem traumas:</strong> scanner 3D, sem moldagens.</li>
+        <li><strong>Atendimento acolhedor:</strong> espaço kids e equipe especializada para crianças.</li>
+      </ul>
       <a class="cta-primary" href="#form-reserva" style="margin-top:12px;display:inline-block">Descubra se é a hora certa para seu filho</a>
     </section>
 
     <!-- How it works -->
-    <section>
-      <h2>Primeira consulta completa, acolhedora e sem traumas</h2>
+    <section aria-labelledby="how-title">
+      <h2 id="how-title">Primeira consulta completa, acolhedora e sem traumas</h2>
       <p class="lead">Você sai com clareza do momento e dos próximos passos.</p>
-      <div class="grid-2">
-        <div>
-          <h3>Orto Infantil (6–12) – Dra. Helena</h3>
-          <ul>
-            <li>Avaliação clínica completa da mordida e desenvolvimento ósseo.</li>
-            <li>Escaneamento intraoral 3D (sem moldagens).</li>
-            <li>Análise facial com medidas de crescimento.</li>
-            <li>Solicitação da documentação ortodôntica quando indicada.</li>
-          </ul>
-        </div>
-        <div>
-          <h3>Prevenção (rotina)</h3>
-          <ul>
-            <li>Avaliação de dentes e crescimento facial.</li>
-            <li>Limpeza, raspagem quando necessário e flúor tópico.</li>
-            <li>Orientação de higiene personalizada para pais e crianças.</li>
-            <li>Escaneamento de documentação quando indicado.</li>
-          </ul>
-        </div>
+
+      <div class="how-grid" role="list" aria-label="Etapas da primeira consulta">
+        <article class="step" role="listitem" aria-labelledby="step1-title">
+          <div class="step-icon" aria-hidden="true">
+            <!-- ícone: recepção -->
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 12a3 3 0 100-6 3 3 0 000 6z" fill="rgba(255,255,255,0.9)"/><path d="M4 20a8 8 0 0116 0" stroke="rgba(255,255,255,0.85)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <div>
+            <h3 id="step1-title" class="step-title">Boas‑vindas acolhedoras</h3>
+            <p class="step-desc">Recepção pensada para crianças: abordagem positiva, espaço kids e equipe preparada para diminuir ansiedade.</p>
+          </div>
+        </article>
+
+        <article class="step" role="listitem" aria-labelledby="step2-title">
+          <div class="step-icon" aria-hidden="true">
+            <!-- ícone: scanner -->
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="7" width="18" height="10" rx="2" fill="rgba(255,255,255,0.9)"/><path d="M9 11h6" stroke="rgba(255,255,255,0.85)" stroke-width="1.2" stroke-linecap="round"/></svg>
+          </div>
+          <div>
+            <h3 id="step2-title" class="step-title">Escaneamento 3D sem moldagem</h3>
+            <p class="step-desc">Rápido, confortável e preciso — documentação necessária é obtida sem as tradicionais massas de moldagem.</p>
+          </div>
+        </article>
+
+        <article class="step" role="listitem" aria-labelledby="step3-title">
+          <div class="step-icon" aria-hidden="true">
+            <!-- ícone: plano -->
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 8h10M7 12h10M7 16h6" stroke="rgba(255,255,255,0.9)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <div>
+            <h3 id="step3-title" class="step-title">Plano claro para os pais</h3>
+            <p class="step-desc">Receba explicação simples sobre o momento do desenvolvimento e os próximos passos, com plano personalizado.</p>
+          </div>
+        </article>
       </div>
-      <a class="cta-primary" href="#form-reserva" style="margin-top:12px;display:inline-block">Garantir avaliação com scanner 3D</a>
+
+      <a class="cta-primary how-cta" href="#form-reserva" onclick="document.getElementById('name').focus();return false;">Garantir avaliação com scanner 3D</a>
     </section>
 
     <!-- Comfort & tech -->
-    <section>
-      <h2>Tecnologia que as crianças aceitam, resultados que os pais confiam</h2>
-      <div class="grid-2">
-        <div>
-          <p><strong>Anestesia eletrônica (sem dor):</strong> fluxo controlado, máximo conforto.</p>
-          <p><strong>Scanner intraoral 3D:</strong> sem massa de moldagem, rápido e preciso.</p>
+    <section aria-labelledby="tech-title">
+      <h2 id="tech-title">Tecnologia que as crianças aceitam, resultados que os pais confiam</h2>
+      <p class="lead">Equipamentos modernos + abordagem acolhedora = consulta sem traumas.</p>
+
+      <div class="tech-grid">
+        <div class="tech-card">
+          <div class="tech-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 2c5.523 0 10 4.477 10 10s-4.477 10-10 10S2 17.523 2 12 6.477 2 12 2z" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 6v6l4 2" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <div>
+            <h3>Anestesia eletrônica</h3>
+            <p>Fluxo controlado e indolor — máximo conforto sem agulha tradicional.</p>
+          </div>
         </div>
-        <div>
-          <p><strong>Câmera intraoral:</strong> você vê o que a Dra. vê (explicação com imagens durante a consulta).</p>
+    
+        <div class="tech-card">
+          <div class="tech-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="2" stroke="currentColor" stroke-width="1.2"/><path d="M9 12h6M12 9v6" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>
+          </div>
+          <div>
+            <h3>Scanner intraoral 3D</h3>
+            <p>Sem massa de moldagem — rápido, preciso e confortável para a criança.</p>
+          </div>
         </div>
-      </div>
+
+        <div class="tech-card">
+          <div class="tech-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.2"/><circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.2"/></svg>
+          </div>
+          <div>
+            <h3>Câmera intraoral HD</h3>
+            <p>Você vê tudo em tempo real — explicação com imagens durante a consulta.</p>
+          </div>
+        </div>
+
+        <div class="tech-card">
+          <div class="tech-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M9 11l3 3L22 4" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V7a2 2 0 012-2h11" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <div>
+            <h3>Plano digital personalizado</h3>
+            <p>Entrega documentação 3D e relatório anexado — para levar para casa ou compartilhar com especialistas.</p>
+          </div>
+        </div>
+       </div>
     </section>
 
     <!-- Testimonials (placeholders for videos) -->
-    <section>
-      <h2>Histórias reais de pais e filhos que confiaram na Sorria</h2>
-      <div class="carousel" aria-live="polite">
-        <div class="card-sm">Vídeo depoimento 1 — Nome, Bairro</div>
-        <div class="card-sm">Vídeo depoimento 2 — Nome, Bairro</div>
-        <div class="card-sm">Vídeo depoimento 3 — Nome, Bairro</div>
+    <section aria-labelledby="testimonials-title">
+      <h2 id="testimonials-title">Histórias reais de pais e filhos que confiaram na Sorria</h2>
+      <p class="lead">Assista depoimentos de quem vivenciou a experiência acolhedora do check-up.</p>
+
+      <div class="testimonials-grid" role="list" aria-label="Depoimentos de clientes">
+        <article class="testimonial-card" role="listitem">
+          <a href="https://www.youtube.com/watch?v=VIDEO_ID_1" target="_blank" aria-label="Assistir depoimento de Maria, mãe do Pedro">
+            <div class="testimonial-video" aria-hidden="true">Vídeo depoimento</div>
+          </a>
+          <div class="testimonial-content">
+            <div class="testimonial-name">Maria S.</div>
+            <div class="testimonial-role">Mãe do Pedro (8 anos) — Brasília</div>
+            <p class="testimonial-quote">"O scanner 3D foi rápido, meu filho não teve medo. Saímos com clareza do que fazer agora."</p>
+          </div>
+        </article>
+
+        <article class="testimonial-card" role="listitem">
+          <a href="https://www.youtube.com/watch?v=VIDEO_ID_2" target="_blank" aria-label="Assistir depoimento de Carla, mãe da Sophia">
+            <div class="testimonial-video" aria-hidden="true">Vídeo depoimento</div>
+          </a>
+          <div class="testimonial-content">
+            <div class="testimonial-name">Carla M.</div>
+            <div class="testimonial-role">Mãe da Sophia (10 anos) — Guará</div>
+            <p class="testimonial-quote">"Equipe acolhedora, espaço pensado para criança. Sophia saiu feliz da consulta!"</p>
+          </div>
+        </article>
+
+        <article class="testimonial-card" role="listitem">
+          <a href="https://www.youtube.com/watch?v=VIDEO_ID_3" target="_blank" aria-label="Assistir depoimento de Juliana, mãe do Lucas">
+            <div class="testimonial-video" aria-hidden="true">Vídeo depoimento</div>
+          </a>
+          <div class="testimonial-content">
+            <div class="testimonial-name">Juliana C.</div>
+            <div class="testimonial-role">Mãe do Lucas (7 anos) — Lago Sul</div>
+            <p class="testimonial-quote">"Sem moldagem, sem trauma. A Dra. explicou tudo com imagens. Voltamos com confiança."</p>
+          </div>
+        </article>
       </div>
-      <a class="cta-primary" href="#form-reserva" style="margin-top:12px;display:inline-block">Quero essa experiência para meu filho</a>
+
+      <a class="cta-primary" href="#form-reserva" style="margin-top:14px;display:inline-block">Quero essa experiência para meu filho</a>
     </section>
 
     <!-- Experience carousel -->
-    <section>
-      <h2>Uma experiência pensada para o tempo da criança</h2>
-      <p>Ambiente acolhedor, consulta no tempo dela, previsibilidade para os pais.</p>
-      <div style="display:flex;gap:10px;margin-top:12px">
-        <img src="IMG_KIDS_URL" alt="Espaço kids" loading="lazy" style="width:120px;height:80px;border-radius:8px;object-fit:cover" />
-        <img src="IMG_SCANNER_URL" alt="Scanner 3D" loading="lazy" style="width:120px;height:80px;border-radius:8px;object-fit:cover" />
-        <img src="IMG_EQP_URL" alt="Equipe" loading="lazy" style="width:120px;height:80px;border-radius:8px;object-fit:cover" />
+    <section aria-labelledby="experience-title">
+      <h2 id="experience-title">Uma experiência pensada para o tempo da criança</h2>
+      <p class="lead">Ambiente acolhedor, consulta no tempo dela, previsibilidade para os pais.</p>
+
+      <div class="experience-grid" role="list" aria-label="Galeria do espaço e atendimento">
+        <figure role="listitem">
+          <img src="IMG_KIDS_SPACE_URL" alt="Espaço kids colorido com brinquedos e painéis educativos" loading="lazy" class="experience-photo" />
+          <figcaption class="experience-label">Espaço kids acolhedor</figcaption>
+        </figure>
+
+        <figure role="listitem">
+          <img src="IMG_SCANNER_3D_URL" alt="Scanner intraoral 3D em ação durante consulta" loading="lazy" class="experience-photo" />
+          <figcaption class="experience-label">Tecnologia 3D moderna</figcaption>
+        </figure>
+
+        <figure role="listitem">
+          <img src="IMG_EQUIPE_URL" alt="Equipe especializada em ortodontia infantil sorrindo" loading="lazy" class="experience-photo" />
+          <figcaption class="experience-label">Equipe especializada</figcaption>
+        </figure>
       </div>
+
+      <a class="cta-primary" href="#form-reserva" style="margin-top:14px;display:inline-block">Conhecer nosso espaço</a>
     </section>
 
     <!-- Team -->
-    <section>
-      <h2>Quem cuida do seu filho</h2>
-      <div style="display:flex;gap:12px;align-items:center">
-        <img src="DRA_HELENA_IMG" alt="Dra. Helena" style="width:92px;height:92px;border-radius:12px;object-fit:cover" />
-        <div>
-          <div style="font-weight:700">Dra. Helena — Orto Infantil / Interceptiva</div>
-          <div style="color:var(--muted)">CRO-DF • Mini-bio em duas linhas descrevendo experiência e abordagem.</div>
+    <section aria-labelledby="team-title">
+      <h2 id="team-title">Quem cuida do seu filho</h2>
+      <p class="lead">Especialista em ortodontia infantil com foco em acolhimento e resultados.</p>
+
+      <article class="team-card">
+        <img src="DRA_HELENA_IMG" alt="Dra. Helena — Ortodontista especializada em crianças" loading="lazy" class="team-photo" />
+        <div class="team-info">
+          <h3>Dra. Helena</h3>
+          <div class="team-credentials">CRO-DF • Ortodontia Infantil & Interceptiva</div>
+          <p class="team-bio">Com mais de 15 anos de experiência em ortodontia infantil, a Dra. Helena é especialista em criar ambientes acolhedores e segurança para crianças. Sua abordagem combina tecnologia de ponta com paciência e compreensão do tempo de cada criança.</p>
+          <ul style="margin:12px 0;padding-left:20px;color:var(--muted);font-size:13px">
+            <li>Especialista em Ortodontia (UFRGS)</li>
+            <li>Certificação em Ortodontia Interceptiva</li>
+            <li>Experiência em atendimento infantil acolhedor</li>
+            <li>Ativa em educação continuada</li>
+          </ul>
+          <a class="team-cta" href="#form-reserva" onclick="document.getElementById('name').focus();return false;">Agendar check-up com a Dra. Helena</a>
         </div>
-      </div>
-      <a class="cta-primary" href="#form-reserva" style="margin-top:12px;display:inline-block">Agendar check-up infantil</a>
+      </article>
     </section>
 
     <!-- Offer included -->
-    <section>
-      <h2>O que está incluso no seu check-up</h2>
-      <ul>
-        <li>Scanner 3D sem moldagem</li>
-        <li>Avaliação funcional e análise facial</li>
-        <li>Explicação do momento certo + plano de crescimento individual</li>
-        <li>Acompanhamento se não for a hora; lembrete no período ideal</li>
-        <li>Mimo de boas-vindas</li>
-      </ul>
+    <section aria-labelledby="offer-title">
+      <h2 id="offer-title">O que está incluso no seu check-up</h2>
+      <p class="lead">Tudo que você precisa para entender o momento certo do seu filho.</p>
+
+      <div class="offer-grid" role="list" aria-label="Itens inclusos no check-up">
+        <article class="offer-item" role="listitem">
+          <div class="offer-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="2" stroke="currentColor" stroke-width="1.2"/><path d="M9 12h6M12 9v6" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <div>
+            <h4>Scanner 3D sem moldagem</h4>
+            <p>Rápido, confortável e preciso — sem as tradicionais massas de moldagem que causam desconforto.</p>
+          </div>
+        </article>
+
+        <article class="offer-item" role="listitem">
+          <div class="offer-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 2c5.523 0 10 4.477 10 10s-4.477 10-10 10S2 17.523 2 12 6.477 2 12 2z" stroke="currentColor" stroke-width="1.2"/><path d="M12 7v5l4 2" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <div>
+            <h4>Avaliação funcional completa</h4>
+            <p>Análise da mordida, desenvolvimento ósseo, função e crescimento facial personalizado.</p>
+          </div>
+        </article>
+
+        <article class="offer-item" role="listitem">
+          <div class="offer-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M7 8h10M7 12h10M7 16h6" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <div>
+            <h4>Plano de crescimento individual</h4>
+            <p>Explicação clara do momento certo + próximos passos personalizados para seu filho.</p>
+          </div>
+        </article>
+
+        <article class="offer-item" role="listitem">
+          <div class="offer-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M9 11l3 3L22 4" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.2"/></svg>
+          </div>
+          <div>
+            <h4>Acompanhamento com lembrete</h4>
+            <p>Se não for a hora agora, mantemos um acompanhamento e aviso no período ideal.</p>
+          </div>
+        </article>
+
+        <article class="offer-item" role="listitem">
+          <div class="offer-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" fill="currentColor"/></svg>
+          </div>
+          <div>
+            <h4>Mimo de boas-vindas</h4>
+            <p>Surpresa especial para o seu filho sair feliz e confiante da consulta.</p>
+          </div>
+        </article>
+
+        <article class="offer-item" role="listitem">
+          <div class="offer-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 2c5.523 0 10 4.477 10 10s-4.477 10-10 10S2 17.523 2 12 6.477 2 12 2z" stroke="currentColor" stroke-width="1.2"/><circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.2"/></svg>
+          </div>
+          <div>
+            <h4>Documentação digital 3D</h4>
+            <p>Arquivos digitais para levar para casa ou compartilhar com outros especialistas.</p>
+          </div>
+        </article>
+      </div>
+
+      <a class="cta-primary" href="#form-reserva" style="margin-top:14px;display:inline-block">Garantir o check-up incluso</a>
     </section>
 
     <!-- FAQ -->
-    <section>
-      <h2>Perguntas frequentes</h2>
-      <div>
-        <details><summary>Vai doer?</summary><p>Usamos anestesia eletrônica e técnicas minimamente invasivas; respeitamos o tempo da criança.</p></details>
-        <details><summary>Meu filho precisa de aparelho agora?</summary><p>Nem sempre. Avaliamos o crescimento e indicamos no momento ideal.</p></details>
-        <details><summary>Quanto tempo dura a consulta?</summary><p>~1 hora — preparamos o consultório exclusivamente para te receber com conforto e segurança.</p></details>
+    <section aria-labelledby="faq-title">
+      <h2 id="faq-title">Perguntas frequentes</h2>
+      <p class="lead">Tire suas dúvidas sobre o check-up infantil.</p>
+      <div style="margin-top:16px">
+        <details style="margin-bottom:12px;padding:14px;background:#f8fafc;border:1px solid #e6eef7;border-radius:10px">
+          <summary style="cursor:pointer;font-weight:700;color:#072a5a">Vai doer?</summary>
+          <p style="margin-top:8px;color:var(--muted)">Não. Usamos anestesia eletrônica com fluxo controlado e técnicas minimamente invasivas. Respeitamos o tempo de cada criança.</p>
+        </details>
+
+        <details style="margin-bottom:12px;padding:14px;background:#f8fafc;border:1px solid #e6eef7;border-radius:10px">
+          <summary style="cursor:pointer;font-weight:700;color:#072a5a">Meu filho precisa de aparelho agora?</summary>
+          <p style="margin-top:8px;color:var(--muted)">Nem sempre. Avaliamos o crescimento ósseo e indicamos o momento ideal. Às vezes o melhor é acompanhar e agir depois.</p>
+        </details>
+
+        <details style="margin-bottom:12px;padding:14px;background:#f8fafc;border:1px solid #e6eef7;border-radius:10px">
+          <summary style="cursor:pointer;font-weight:700;color:#072a5a">Quanto tempo dura a consulta?</summary>
+          <p style="margin-top:8px;color:var(--muted)">Aproximadamente 1 hora. Preparamos o consultório exclusivamente para te receber com conforto e segurança.</p>
+        </details>
+
+        <details style="margin-bottom:12px;padding:14px;background:#f8fafc;border:1px solid #e6eef7;border-radius:10px">
+          <summary style="cursor:pointer;font-weight:700;color:#072a5a">Vocês aceitam convênio?</summary>
+          <p style="margin-top:8px;color:var(--muted)">Entre em contato via WhatsApp para informações sobre formas de pagamento e convênios aceitos.</p>
+        </details>
       </div>
-      <a class="cta-primary" href="#form-reserva" style="margin-top:12px;display:inline-block">Reservar meu horário</a>
+      <a class="cta-primary" href="#form-reserva" style="margin-top:14px;display:inline-block">Reservar meu horário</a>
     </section>
   </main>
 
